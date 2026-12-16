@@ -1,0 +1,19 @@
+{
+  "id": "panqueca-da-casa",
+  "nome": "Panqueca da casa",
+  "porcoes": 4,
+  "tempoMin": 20,
+  "ingredientes": [
+    {"nome": "farinha de trigo", "quantidade": 1.5, "unidade": "xicara"},
+    {"nome": "leite", "quantidade": 1, "unidade": "xicara"},
+    {"nome": "ovos", "quantidade": 2, "unidade": "unidade"},
+    {"nome": "açúcar", "quantidade": 2, "unidade": "colher_sopa"},
+    {"nome": "fermento em pó", "quantidade": 1, "unidade": "colher_cha"},
+    {"nome": "manteiga", "quantidade": 1, "unidade": "colher_sopa", "observacao": "derretida"}
+  ],
+  "passos": [
+    "Misture os secos, junte leite, ovos e manteiga e mexa só até incorporar.",
+    "Descanse a massa por 5 minutos.",
+    "Frigideira quente e levemente untada: uma concha por panqueca, vire quando surgirem bolhas."
+  ]
+}
