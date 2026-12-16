@@ -1,0 +1,15 @@
+{
+  "name": "ara179-cozinha-essencial",
+  "version": "1.0.0",
+  "description": "Técnicas, cortes e receitas base: escalar por porções, conversor de medidas e técnicas passo a passo, tudo local e privado.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
